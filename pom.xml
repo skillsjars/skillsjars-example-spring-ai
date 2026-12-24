@@ -7,7 +7,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.2.0</version>
+		<version>4.2.1</version>
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 
@@ -20,7 +20,7 @@
 	<properties>
 		<java.version>17</java.version>
 		<maven.deploy.skip>true</maven.deploy.skip>
-		<spring-ai.version>2.1.0</spring-ai.version>
+		<spring-ai.version>2.1.1</spring-ai.version>
 	</properties>
 
 	<dependencies>
@@ -70,7 +70,7 @@
 			<plugin>
 				<groupId>com.skillsjars</groupId>
 				<artifactId>maven-plugin</artifactId>
-				<version>0.0.8</version>
+				<version>0.0.9</version>
 				<configuration><dir>.kiro/skills</dir></configuration>
 				<dependencies>
 					<!-- SkillsJars for AI Code Agents -->
